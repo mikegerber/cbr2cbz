@@ -1,5 +1,7 @@
 # cbr2cbz
 
+[![Test Python](https://github.com/mikegerber/cbr2cbz/actions/workflows/test-python.yml/badge.svg)](https://github.com/mikegerber/cbr2cbz/actions/workflows/test-python.yml)
+
 Convert comic books from CBR to CBZ format. CBR files are essentially RAR archives containing
 images. This tool repackages them as ZIP archives (CBZ), which are supported by more comic book
 readers.
