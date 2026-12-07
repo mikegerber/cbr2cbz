@@ -29,6 +29,12 @@ git clone https://cvs.moegen-wir.net/mikegerber/cbr2cbz.git
 uv run --project /path/to/cbr2cbz cbr2cbz
 ```
 
+Or, for testing, run it without installing:
+
+```sh
+uv tool run "git+https://cvs.moegen-wir.net/mikegerber/cbr2cbz.git" example.cbr
+``
+
 
 ## Usage
 
