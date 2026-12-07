@@ -15,3 +15,8 @@ dependencies = [
 
 [project.scripts]
 cbr2cbz = "cbr2cbz.cli:convert"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

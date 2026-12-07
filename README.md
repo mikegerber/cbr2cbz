@@ -35,3 +35,8 @@ Run the command from the command line:
 ```sh
 cbr2cbz example.cbr
 ```
+
+
+## Developer information
+
+See [README-dev.md](README-dev.md) for development instructions.
